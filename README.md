@@ -1,6 +1,6 @@
 # OpenCode Modes — single engine, selectable backends and workspaces
 
-This pack gives HenricHuntsman's **Go-based OpenCode Revival** a terminal selection menu on Ubuntu. It is a companion tool, **not** a fork, a new release of OpenCode, or an N64 emulator. It does **not** modify `~/dev/opencode-revival` (where two uncommitted Bash/prompt changes were reported) or `~/dev/TraceForge-FreeBuff-2026-10-17`.
+This pack gives HenricHuntsman's **Go-based OpenCode Revival** a terminal selection menu on Ubuntu. It is a companion tool, **not** a fork, a new release of OpenCode, or an N64 emulator. It does **not** modify `~/dev/opencode-revival` or `~/dev/TraceForge-FreeBuff-2026-10-17`.
 
 ## What the names mean
 
