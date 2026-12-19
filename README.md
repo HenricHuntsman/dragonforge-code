@@ -1,6 +1,6 @@
-# OpenCode Modes — single engine, selectable backends and workspaces
+# DragonForge Code · OpenCode Modes
 
-This pack gives HenricHuntsman's **Go-based OpenCode Revival** a terminal selection menu on Ubuntu. It is a companion tool, **not** a fork, a new release of OpenCode, or an N64 emulator. It does **not** modify `~/dev/opencode-revival` or `~/dev/TraceForge-FreeBuff-2026-10-17`.
+Choose a project directory and a model backend from an Ubuntu terminal. The [launcher](opencode-modes.sh) uses one build of [OpenCode Revival](https://github.com/HenricHuntsman/opencode) across all modes. It leaves existing project checkouts in place.
 
 ## What the names mean
 
