@@ -68,4 +68,3 @@ This launcher package has not been installed or run on Henric's Ubuntu computer;
 - The N64 profile is a skill/instruction layer, not automatic reverse-engineering or permission to manipulate ROMs.
 - An eventual TraceForge adapter should be read-only and separately tested, rather than opening the user's active working tree to the agent by default.
 - No new release tag, branch or GitHub commit is created by this pack. After local tests, the launcher can be added to a reviewed PR in the public fork.
-# dragonforge-code
